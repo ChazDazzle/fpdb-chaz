@@ -348,7 +348,7 @@ class PokerStars(HandHistoryConverter):
             info['currency'] = 'play'
 
         if info['limitType'] == 'fl' and info['bb'] is not None:
-            if info['type'] == 'ring':
+            if info['type'] == 'ring' and info['base'] != 'stud':
                 try:
                     info['sb'] = self.Lim_Blinds[mg['BB']][0]
                     info['bb'] = self.Lim_Blinds[mg['BB']][1]
