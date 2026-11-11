@@ -41,10 +41,10 @@ Total pot ¥3457.86 | Rake ¥20.60
 Hand was run twice
 FIRST Board [2c Qs 4s Ad 8d]
 SECOND Board [2c Qs 4s Ad 8s]
-Seat 1: Player5 (¥1718.63) with three of a kind, Aces, and won (¥1718.63) with a flush, Ace high
-Seat 2: Player6 (didn't bet)
+Seat 1: Hero showed [7s Qd 7h As Ac] and won (¥1718.63) with three of a kind, Aces, and won (¥1718.63) with a flush, Ace high
+Seat 2: Player0 folded before Flop (didn't bet)
 Seat 3: Player1 (button) folded on the Flop
 Seat 4: Player2 (small blind) folded before Flop
 Seat 5: Player3 (big blind) showed [8h 2s 2d Js Kd]
-Seat 6: Player7 (didn't bet)
+Seat 6: Player4 folded before Flop (didn't bet)
 Hand ended at 2023/12/11 23:57:24

@@ -29,12 +29,9 @@ Player0 collected 150 from pot
 *** SUMMARY ***
 Total pot 150 | Rake 0 
 Board [6h Qs Kh]
-Seat 1: Player5 (didn't bet)
+Seat 1: Hero folded before Flop (didn't bet)
 Seat 2: Player0 (button) collected (150)
 Seat 3: Player1 (small blind) folded on the Flop 
 Seat 4: Player2 (big blind) folded on the Flop 
-Seat 5: Player6 (didn't bet)
-Seat 6: Player7 (didn't bet)
-
-
-[... 9 more hands in original email, truncated in sample ...]
+Seat 5: Player3 folded before Flop (didn't bet)
+Seat 6: Player4 folded before Flop (didn't bet)

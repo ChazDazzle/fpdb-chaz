@@ -28,7 +28,7 @@ Player2 collected ¥13.30 from pot
 *** SUMMARY ***
 Total pot ¥14 | Rake ¥0.70
 Board [2s Ah Qh 2c 9d]
-Seat 2: Player3 (didn't bet)
+Seat 2: Player0 folded before Flop (didn't bet)
 Seat 4: Player1 (button) folded before Flop (didn't bet)
 Seat 5: Hero (small blind) showed [8h 6h] and lost with a pair of Deuces
 Seat 6: Player2 (big blind) showed [Qc 3d] and won (¥13.30) with two pair, Queens and Deuces

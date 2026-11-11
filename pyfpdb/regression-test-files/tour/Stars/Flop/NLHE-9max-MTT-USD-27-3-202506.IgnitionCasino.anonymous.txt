@@ -39,11 +39,11 @@ Hero collected 2900 from pot
 *** SUMMARY ***
 Total pot 2900 | Rake 0
 Board [6s 4c 8s 3c 7s]
-Seat 1: Player7 (didn't bet)
-Seat 2: Player8 (didn't bet)
-Seat 3: Player9 (didn't bet)
+Seat 1: Player0 folded before Flop (didn't bet)
+Seat 2: Player1 folded before Flop (didn't bet)
+Seat 3: Player2 folded before Flop (didn't bet)
 Seat 4: Player3 mucked
-Seat 5: Player10 (didn't bet)
+Seat 5: Player4 folded before Flop (didn't bet)
 Seat 7: Player5 (button) folded before Flop (didn't bet)
 Seat 8: Player6 (small blind) folded on the Turn
 Seat 9: Hero (big blind) showed [9c 8c] and won (2900) with a pair of Eights

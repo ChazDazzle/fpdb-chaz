@@ -26,8 +26,8 @@ Hero collected 18150000 from pot
 *** SUMMARY ***
 Total pot 18150000 | Rake 0
 Seat 4: Player0 (big blind) folded before Flop
-Seat 5: Player4 (didn't bet)
-Seat 6: Player5 (didn't bet)
+Seat 5: Player1 folded before Flop (didn't bet)
+Seat 6: Player2 folded before Flop (didn't bet)
 Seat 7: Hero (button) collected (18150000)
 Seat 8: Player3 (small blind) folded before Flop
 Hand ended at 2026/11/09 2:42:28

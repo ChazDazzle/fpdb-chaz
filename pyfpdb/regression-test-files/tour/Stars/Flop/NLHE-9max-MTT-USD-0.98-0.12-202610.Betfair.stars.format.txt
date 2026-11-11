@@ -37,4 +37,4 @@ Board [Qd 8c 7c Kh 5h]
 Seat 6: Player0 (button) folded before Flop (didn't bet)
 Seat 7: Player1 (small blind) showed [Jc Tc] and lost with high card King
 Seat 8: Hero (big blind) showed [Jd Js] and won (121772) with a pair of Jacks
-Seat 9: Player3 (didn't bet)
+Seat 9: Player2 folded before Flop (didn't bet)
