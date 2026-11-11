@@ -1,0 +1,50 @@
+PokerBROS Hand #2944723700173: 5 Card Omaha Pot Limit (¥5/¥10 CNY) - 2023/12/11 23:55:23 UTC
+Table 'ClubId:88888,Table:PBRS_88888_29447237' 6-max Seat #3 is the button
+Seat 1: Hero (¥1708.93 in chips)
+Seat 2: Player0 (¥2194.92 in chips)
+Seat 3: Player1 (¥3721.64 in chips)
+Seat 4: Player2 (¥1245.40 in chips)
+Seat 5: Player3 (¥3098.42 in chips)
+Seat 6: Player4 (¥1000 in chips)
+Player2: posts small blind ¥5
+Player3: posts big blind ¥10
+*** HOLE CARDS ***
+Dealt to Hero [7s Qd 7h As Ac]
+Player4: folds
+Hero: raises ¥25 to ¥35
+Player0: folds
+Player1: calls ¥35
+Player2: folds
+Player3: calls ¥25
+*** FLOP *** [2c Qs 4s] {Rake: ¥0}
+Player3: checks
+Hero: bets ¥73.33
+Player1: folds
+Player3: raises ¥256.66 to ¥329.99
+Hero: calls ¥256.66
+*** TURN *** [2c Qs 4s] [Ad] {Rake: ¥0}
+Player3: bets ¥769.98
+Hero: raises ¥573.96 to ¥1343.94 and is all-in
+Player3: calls ¥573.96
+*** FIRST RIVER *** [2c Qs 4s Ad] [8d]
+*** SECOND RIVER *** [2c Qs 4s Ad] [8s]
+*** FIRST SHOW DOWN ***
+Player3: mucks hand
+Hero: shows [7s Qd 7h As Ac] (three of a kind, Aces)
+Hero collected ¥1718.63 from pot
+*** SECOND SHOW DOWN ***
+Player3: mucks hand
+Hero: shows [7s Qd 7h As Ac] (a flush, Ace high)
+Hero collected ¥1718.63 from pot
+*** SUMMARY ***
+Total pot ¥3457.86 | Rake ¥20.60
+Hand was run twice
+FIRST Board [2c Qs 4s Ad 8d]
+SECOND Board [2c Qs 4s Ad 8s]
+Seat 1: Player5 (¥1718.63) with three of a kind, Aces, and won (¥1718.63) with a flush, Ace high
+Seat 2: Player6 (didn't bet)
+Seat 3: Player1 (button) folded on the Flop
+Seat 4: Player2 (small blind) folded before Flop
+Seat 5: Player3 (big blind) showed [8h 2s 2d Js Kd]
+Seat 6: Player7 (didn't bet)
+Hand ended at 2023/12/11 23:57:24

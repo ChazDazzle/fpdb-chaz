@@ -1,0 +1,50 @@
+IgnitionCasino Hand #5181767512: Tournament #36421955982, $27+$3 USD Hold'em No Limit Anonymous - Level (75/150) - 2025/06/25 19:09:07 UTC
+Table 'IGN_36421955982 1' 9-max Seat #7 is the button
+Seat 1: Player0 (3203 in chips)
+Seat 2: Player1 (10150 in chips)
+Seat 3: Player2 (9850 in chips)
+Seat 4: Player3 (10080 in chips)
+Seat 5: Player4 (10495 in chips)
+Seat 7: Player5 (11650 in chips)
+Seat 8: Player6 (10560 in chips)
+Seat 9: Hero (10410 in chips)
+Player6: posts small blind 75
+Hero: posts big blind 150
+*** HOLE CARDS ***
+Dealt to Hero [9c 8c]
+Player0: folds
+Player1: folds
+Player2: folds
+Player3: raises 150 to 300
+Player4: folds
+Player5: folds
+Player6: calls 225
+Hero: calls 150
+*** FLOP *** [6s 4c 8s]
+Player6: checks
+Hero: checks
+Player3: checks
+*** TURN *** [6s 4c 8s] [3c]
+Player6: bets 250
+Hero: raises 625 to 875
+Player3: calls 875
+Player6: folds
+*** RIVER *** [6s 4c 8s 3c] [7s]
+Hero: checks
+Player3: checks
+*** SHOW DOWN ***
+Hero: shows [9c 8c] (a pair of Eights)
+Player3: mucks hand
+Hero collected 2900 from pot
+*** SUMMARY ***
+Total pot 2900 | Rake 0
+Board [6s 4c 8s 3c 7s]
+Seat 1: Player7 (didn't bet)
+Seat 2: Player8 (didn't bet)
+Seat 3: Player9 (didn't bet)
+Seat 4: Player3 mucked
+Seat 5: Player10 (didn't bet)
+Seat 7: Player5 (button) folded before Flop (didn't bet)
+Seat 8: Player6 (small blind) folded on the Turn
+Seat 9: Hero (big blind) showed [9c 8c] and won (2900) with a pair of Eights
+Hand ended at 2025/06/25 19:11:03

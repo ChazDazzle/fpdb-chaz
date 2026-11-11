@@ -1,0 +1,42 @@
+RedDragon Hand #973188867: Hold'em No Limit ($1/$2 USD) - 2025/07/05 02:05:12 UTC
+Table 'MasaCash6169490' 9-max Seat #2 is the button
+Seat 1: Hero ($494.3 in chips)
+Seat 2: Player0 ($1201.93 in chips)
+Seat 8: Player1 ($344.98 in chips)
+Seat 9: Player2 ($2614.19 in chips)
+Player1: posts small blind $1
+Player2: posts big blind $2
+Player2: posts straddle $2
+*** HOLE CARDS ***
+Dealt to Hero [Qc Jc]
+Hero: raises $8 to $12
+Player0: raises $29 to $41
+Player1: calls $40
+Player2: calls $37
+Hero: calls $29
+*** FLOP *** [Kc As 3c]
+Player1: checks
+Player2: checks
+Hero: checks
+Player0: bets $54.12
+Player1: folds
+Player2: folds
+Hero: calls $54.12
+*** TURN *** [Kc As 3c] [Jh]
+Hero: checks
+Player0: bets $89.83
+Hero: calls $89.83
+*** RIVER *** [Kc As 3c Jh] [Ks]
+Hero: bets $309.35 and is all-in
+Player0: calls $309.35
+*** SHOW DOWN ***
+Hero: shows [Qc Jc] (two pair, Kings and Jacks)
+Player0: shows [Ac Kd] (a full house, Kings full of Aces)
+Player0 collected $1050.1 from pot
+*** SUMMARY ***
+Total pot $1070.6 | Rake $20.5
+Board [Kc As 3c Jh Ks]
+Seat 1: Hero showed [Qc Jc] and lost
+Seat 2: Player0 (button) showed [Ac Kd] and won ($1050.1)
+Seat 8: Player1 (small blind) folded on the Flop
+Seat 9: Player2 (big blind) folded on the Flop

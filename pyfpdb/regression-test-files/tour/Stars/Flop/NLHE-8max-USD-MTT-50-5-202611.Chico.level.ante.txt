@@ -1,0 +1,33 @@
+Chico Hand #1688900985: Tournament #242256415, $50+$5 USD Hold'em No Limit - Level (600000/1200000 - Ante 150000) - 2026/11/09 2:41:48 UTC
+Table 'CHC_242256415 3' 8-max Seat #7 is the button
+Seat 4: Player0 (38491426 in chips)
+Seat 5: Player1 (13695464 in chips)
+Seat 6: Player2 (32288461 in chips)
+Seat 7: Hero (95219253 in chips)
+Seat 8: Player3 (24905396 in chips)
+Player0: posts the ante 150000
+Player1: posts the ante 150000
+Player2: posts the ante 150000
+Hero: posts the ante 150000
+Player3: posts the ante 150000
+Player3: posts small blind 600000
+Player0: posts big blind 1200000
+*** HOLE CARDS ***
+Dealt to Hero [Kc 8s]
+Player1: folds
+Player2: folds
+Hero: raises 1200000 to 2400000
+Player3: folds
+Player0: raises 6000000 to 8400000
+Hero: raises 6000000 to 14400000
+Player0: folds
+Uncalled bet (6000000) returned to Hero
+Hero collected 18150000 from pot
+*** SUMMARY ***
+Total pot 18150000 | Rake 0
+Seat 4: Player0 (big blind) folded before Flop
+Seat 5: Player4 (didn't bet)
+Seat 6: Player5 (didn't bet)
+Seat 7: Hero (button) collected (18150000)
+Seat 8: Player3 (small blind) folded before Flop
+Hand ended at 2026/11/09 2:42:28

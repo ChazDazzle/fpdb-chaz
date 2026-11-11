@@ -1,0 +1,40 @@
+SwCPoker Hand #266274898: Tournament (12-Game Freeroll [10 Chips])#266275731, 0+0 Hold'em No Limit - Level VII (25/50) - 2025/07/11 15:48:44 UTC
+Table '266275731 4'(266274724) 6-max Seat #2 is the button
+Seat 1: Hero (1,990 in chips)
+Seat 2: Player0 (620 in chips)
+Seat 3: Player1 (1,416 in chips)
+Seat 4: Player2 (1,814 in chips)
+Seat 5: Player3 (560 in chips)
+Seat 6: Player4 (538 in chips)
+Player1: posts small blind 25
+Player2: posts big blind 50
+*** HOLE CARDS ***
+Dealt to Hero [Js 8c]
+Player3: folds
+Player4: folds
+Hero: folds
+Player0: calls 50
+Player1: calls 25
+Player2: checks
+*** FLOP *** [6h Qs Kh]
+Player1: checks
+Player2: checks
+Player0: bets 50
+Player1: folds
+Player2: folds
+Uncalled bet (50) returned to Player0
+*** SHOW DOWN ***
+Player0: doesn't show hand
+Player0 collected 150 from pot
+*** SUMMARY ***
+Total pot 150 | Rake 0 
+Board [6h Qs Kh]
+Seat 1: Player5 (didn't bet)
+Seat 2: Player0 (button) collected (150)
+Seat 3: Player1 (small blind) folded on the Flop 
+Seat 4: Player2 (big blind) folded on the Flop 
+Seat 5: Player6 (didn't bet)
+Seat 6: Player7 (didn't bet)
+
+
+[... 9 more hands in original email, truncated in sample ...]

@@ -1,0 +1,40 @@
+Betfair Hand #262352115442: Tournament #4037821494, $0.98+$0.12 USD Hold'em No Limit - Level XXVI (1800/3600) - 2026/10/10 4:18:50 WET [2026/10/09 23:18:50 ET]
+Table '4037821494 4' 9-max Seat #6 is the button
+Seat 6: Player0 (156591 in chips)
+Seat 7: Player1 (175388 in chips)
+Seat 8: Hero (60436 in chips)
+Seat 9: Player2 (39585 in chips)
+Player0: posts the ante 450
+Player1: posts the ante 450
+Hero: posts the ante 450
+Player2: posts the ante 450
+Player1: posts small blind 1800
+Hero: posts big blind 3600
+*** HOLE CARDS ***
+Dealt to Hero [Jd Js]
+Player2: folds
+Player0: folds
+Player1: calls 1800
+Hero: raises 9000 to 12600
+Player1: calls 9000
+*** FLOP *** [Qd 8c 7c]
+Player1: checks
+Hero: bets 7200
+Player1: raises 14400 to 21600
+Hero: calls 14400
+*** TURN *** [Qd 8c 7c] [Kh]
+Player1: bets 52650
+Hero: calls 25786 and is all-in
+Uncalled bet (26864) returned to Player1
+*** RIVER *** [Qd 8c 7c Kh] [5h]
+*** SHOW DOWN ***
+Player1: shows [Jc Tc] (high card King)
+Hero: shows [Jd Js] (a pair of Jacks)
+Hero collected 121772 from pot
+*** SUMMARY ***
+Total pot 121772 | Rake 0
+Board [Qd 8c 7c Kh 5h]
+Seat 6: Player0 (button) folded before Flop (didn't bet)
+Seat 7: Player1 (small blind) showed [Jc Tc] and lost with high card King
+Seat 8: Hero (big blind) showed [Jd Js] and won (121772) with a pair of Jacks
+Seat 9: Player3 (didn't bet)

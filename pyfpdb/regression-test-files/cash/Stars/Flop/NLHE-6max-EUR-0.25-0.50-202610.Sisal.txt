@@ -1,0 +1,39 @@
+Sisal Hand #262282300593: Hold'em No Limit (€0.25/€0.50 EUR) [ADM ID: M66A43049B2C4EPS] - 2026/10/03 15:13:42 CET [2026/10/03 9:13:42 ET]
+Table 'Lupus V' 6-max Seat #3 is the button
+Seat 5: Player0 (€57.90 in chips) is sitting out
+Seat 1: Player1 (€15.28 in chips)
+Seat 2: Player2 (€13.49 in chips)
+Seat 3: Player3 (€14.92 in chips)
+Seat 4: Player4 (€53.53 in chips)
+Seat 6: Hero (€75.55 in chips)
+Player4: posts small blind €0.25
+Hero: posts big blind €0.50
+*** HOLE CARDS ***
+Dealt to Hero [Kh Kc]
+Player1: calls €0.50
+Player2: raises €1.75 to €2.25
+Player3: folds
+Player4: raises €5.75 to €8
+Hero: raises €9.50 to €17.50
+Player1: folds
+Player2: calls €11.24 and is all-in
+Player4: raises €36.03 to €53.53 and is all-in
+Hero: calls €36.03
+*** FLOP *** [4h 4c Js]
+*** TURN *** [4h 4c Js] [7h]
+*** RIVER *** [4h 4c Js 7h] [Ks]
+*** SHOW DOWN ***
+Player4: shows [Qd Qh] (two pair, Queens and Fours)
+Hero: shows [Kh Kc] (a full house, Kings full of Fours)
+Hero collected €79.54 from side pot
+Player2: shows [Ac 6c] (a pair of Fours)
+Hero collected €38.51 from main pot
+*** SUMMARY ***
+Total pot €121.05 Main pot €38.51. Side pot €79.54. | Rake €3
+Board [4h 4c Js 7h Ks]
+Seat 5: Player0
+Seat 1: Player1 folded before Flop
+Seat 2: Player2 showed [Ac 6c] and lost with a pair of Fours
+Seat 3: Player3 (button) folded before Flop (didn't bet)
+Seat 4: Player4 (small blind) showed [Qd Qh] and lost with two pair, Queens and Fours
+Seat 6: Hero (big blind) showed [Kh Kc] and won (€118.05) with a full house, Kings full of Fours
